@@ -1,0 +1,36 @@
+{
+    "name": "viniciusjpsilva/laravel-base-repository",
+    "description": "A reusable base repository implementation for Laravel.",
+    "type": "library",
+    "keywords": [
+        "php",
+        "laravel",
+        "repository",
+        "eloquent"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Vinicius J P Silva",
+            "email": "silva.vinicius.pires@gmail.com",
+            "homepage": "https://github.com/viniciusjpsilva",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/database": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViniciusJPSilva\\Repositories\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ViniciusJPSilva\\Repositories\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
