@@ -1,0 +1,26 @@
+/vendor
+
+# Composer
+composer.lock
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+.clover.xml
+
+# PHPUnit
+.phpunit.result.cache
+
+# OS
+*.swp
+*.swo
